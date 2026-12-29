@@ -29,6 +29,14 @@ You can also buy their merch at https://shop.schroedinger-hat.org/
 
 Images can be converted in bulk using `gonord.py`. Just change the input and destinations folders.
 
+## Web App
+
+Browse these wallpapers with search, tags and color filters on [Awesome Wallpapers](https://wallpapers.liaskos.eu/sources/nordic-wallpapers/), an open-source gallery by [AlexandrosLiaskos](https://github.com/AlexandrosLiaskos).
+
+If you like it, give it a star on GitHub:
+
+[![GitHub stars](https://img.shields.io/github/stars/AlexandrosLiaskos/Awesome_Wallpapers?style=social)](https://github.com/AlexandrosLiaskos/Awesome_Wallpapers)
+
 ## NOTE
 This repo is not inactive. I ran out of wallpapers and waiting for pull requests until I find new wallpapers😬
 
